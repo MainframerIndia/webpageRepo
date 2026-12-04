@@ -967,3 +967,113 @@ body {
     }
     .grid-background { opacity: 1; }
 }
+
+/* Join actions stay visible independently of the navigation. */
+.site-header .header-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "brand join" "nav nav";
+    gap: .4rem 1rem;
+    padding-block: .65rem .35rem;
+}
+.header-layout .nav-brand { grid-area: brand; width: fit-content; }
+.header-layout .nav-logo { height: 34px; }
+.header-nav { grid-area: nav; }
+.header-nav .nav-menu { flex-wrap: wrap; gap: .15rem .75rem; }
+.header-nav .nav-menu a { padding: .27rem .38rem; }
+.header-nav a[aria-current="page"] { color: var(--accent-primary); }
+
+.header-join {
+    grid-area: join;
+    display: flex;
+    gap: .5rem;
+}
+.header-join .btn {
+    padding: .5rem .8rem;
+    white-space: nowrap;
+    text-align: center;
+    font-size: .875rem;
+}
+
+:where(main, section[id], #whatsapp, #featured-meetup) { scroll-margin-top: 8.25rem; }
+
+/* Featured meetup */
+.featured-meetup { padding-top: 1.15rem; }
+.featured-card {
+    background: linear-gradient(115deg, #142942, var(--bg-secondary) 74%);
+    border: 1px solid #3d666c;
+    border-left: 4px solid var(--accent-primary);
+    border-radius: .65rem;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) minmax(15rem, .53fr);
+    gap: .75rem clamp(1rem, 2vw, 1.65rem);
+    align-items: start;
+    padding: clamp(.9rem, 2vw, 1.35rem);
+}
+.featured-date {
+    display: grid;
+    min-width: 3.5rem;
+    align-content: center;
+    justify-items: center;
+    border: 1px solid #436e78;
+    border-radius: .4rem;
+    padding: .35rem;
+    color: var(--accent-primary);
+    font-size: .875rem;
+}
+.featured-date strong { font: 600 1.9rem/1 var(--font-display); }
+.featured-kicker { color: var(--accent-primary); font-size: .875rem; margin-bottom: .2rem; }
+.featured-copy h2 {
+    font: 600 clamp(1.25rem, 2.4vw, 1.9rem)/1.22 var(--font-display);
+    margin-bottom: .45rem;
+}
+.featured-copy > p:last-child, .featured-action p { color: var(--text-secondary); }
+.featured-action .btn { text-align: center; width: 100%; padding-inline: .65rem; }
+.featured-action p { font-size: .9rem; margin-top: .45rem; }
+
+/* Community directory */
+.directory-main { padding-bottom: clamp(3rem, 7vw, 6rem); }
+.directory-intro {
+    padding: clamp(2.6rem, 7vw, 5rem) 0 2.1rem;
+    border-bottom: 1px solid var(--border-color);
+}
+.directory-intro h1 {
+    font: 600 clamp(2.25rem, 5.6vw, 4.65rem)/1.06 var(--font-display);
+    letter-spacing: -.045em;
+}
+.directory-intro p:not(.hero-kicker) { max-width: 62ch; margin: .9rem 0 1.1rem; color: var(--text-secondary); }
+.directory-jump { display: flex; gap: .45rem 1.4rem; flex-wrap: wrap; }
+.directory-jump a, .directory-card a { color: var(--accent-secondary); text-underline-offset: .22em; }
+.directory-jump a:hover, .directory-card a:hover { color: var(--accent-primary); }
+.directory-section { padding-top: clamp(2rem, 5vw, 3.4rem); }
+.directory-section h2 { font: 600 clamp(1.4rem, 3.4vw, 2.2rem)/1.2 var(--font-display); margin-bottom: .9rem; }
+.directory-grid { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; }
+.directory-card {
+    border: 1px solid var(--border-color);
+    border-radius: .4rem;
+    background: var(--bg-secondary);
+    padding: .9rem 1rem;
+}
+.directory-card h3 { font: 600 1.1rem/1.35 var(--font-display); margin-bottom: .3rem; }
+.directory-card p { color: var(--text-secondary); }
+.directory-grid { padding-inline-start: 0; }
+
+@media (max-width: 55rem) {
+    :where(main, section[id], #whatsapp, #featured-meetup) { scroll-margin-top: 1rem; }
+    .featured-card { grid-template-columns: auto minmax(0, 1fr); }
+    .featured-action { grid-column: 2; }
+    .featured-action .btn { width: auto; }
+}
+@media (max-width: 40rem) {
+    .site-header .header-layout {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas: "brand" "join" "nav";
+    }
+    .header-join .btn { flex: 1 1 0; padding-inline: .4rem; }
+    .header-nav .nav-menu { gap: .15rem .45rem; }
+    .header-nav .nav-menu a { padding-inline: .18rem; }
+    .featured-card, .directory-grid { grid-template-columns: minmax(0, 1fr); }
+    .featured-date { display: none; }
+    .featured-action { grid-column: auto; }
+    .featured-action .btn { width: 100%; }
+}

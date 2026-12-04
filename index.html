@@ -16,24 +16,49 @@
     
     <a class="skip-link" href="#main-content">Skip to content</a>
 
-    <!-- Navigation -->
-    <nav class="navbar" aria-label="Main navigation">
-        <div class="container">
+    <header class="navbar site-header">
+        <div class="container header-layout">
             <a class="nav-brand" href="#main-content" aria-label="Mainframers India home">
-                <img src="media/MainframerIndiaLogo.webp" alt="Mainframer India Logo" class="nav-logo">
+                <img src="media/MainframerIndiaLogo.webp" alt="" class="nav-logo">
                 <span class="brand-text">MAINFRAMERS.INDIA</span>
             </a>
-            <ul class="nav-menu">
-                <li><a href="#about">About</a></li>
-                <li><a href="#events">Events</a></li>
-                <li><a href="#blog">Meetups</a></li>
-                <li><a href="#join">Join Us</a></li>
-                <li><a href="#founders">Founders</a></li>
-            </ul>
+            <div class="header-join" aria-label="Join Mainframers India">
+                <a href="https://join.slack.com/t/mainframerindia/shared_invite/zt-3cgtajceq-cTiA_47x2oFBdCvnD35zAQ" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Join Slack</a>
+                <a href="https://chat.whatsapp.com/HRwnnr4jf8WJ6X0FTmvzzv" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Join WhatsApp</a>
+            </div>
+            <nav class="header-nav" aria-label="Main navigation">
+                <ul class="nav-menu">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#featured-meetup">Events</a></li>
+                    <li><a href="#blog">Meetups</a></li>
+                    <li><a href="communities.html">Communities</a></li>
+                    <li><a href="#founders">Founders</a></li>
+                </ul>
+            </nav>
         </div>
-    </nav>
+    </header>
 
     <main id="main-content" tabindex="-1">
+        <aside class="featured-meetup" id="featured-meetup" aria-labelledby="featured-title">
+            <div class="container">
+                <div class="featured-card">
+                    <div class="featured-date" aria-hidden="true">
+                        <span>DEC</span>
+                        <strong>12</strong>
+                    </div>
+                    <div class="featured-copy">
+                        <p class="featured-kicker">Chennai · <time datetime="2026-12-12">Saturday, 12 December 2026</time></p>
+                        <h2 id="featured-title">Chennai mainframe meetup: Open to all</h2>
+                        <p>The agenda is open. Want to talk about something mainframe-related? Reach out to Senthil or another community admin. No marketing of products or services, please.</p>
+                    </div>
+                    <div class="featured-action">
+                        <a href="https://forms.gle/MQp5fYASDtsWqiDU6" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Register for the meetup</a>
+                        <p>Seats are first come, first served. Register only if you can attend. If plans change, tell an admin so someone else can take your seat.</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
     <section class="hero" aria-labelledby="hero-heading">
         <div class="container hero-layout">
             <div class="hero-content">
@@ -314,16 +339,15 @@
                             Join our active Slack workspace for real-time discussions, 
                             Q&A, knowledge sharing, and networking with mainframe professionals.
                         </p>
-                        <a href="#whatsapp" class="btn btn-secondary">Ask for a Slack invite</a>
-                        <p class="join-note">Ask the volunteer team in WhatsApp for the current Slack invite.</p>
+                        <a href="https://join.slack.com/t/mainframerindia/shared_invite/zt-3cgtajceq-cTiA_47x2oFBdCvnD35zAQ" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Join Slack</a>
+                        <p class="join-note">Choose Slack if you’d rather not share your phone number with other members.</p>
                     </div>
 
                     <div class="join-card">
                         <div class="join-icon">📱</div>
                         <h3 id="whatsapp">WhatsApp Community</h3>
                         <p>
-                            Join our WhatsApp community for quick updates, discussions, and
-                            instant connection with fellow mainframe professionals.
+                            Get meetup updates and join the conversation in an app you already use.
                         </p>
                         <a href="https://chat.whatsapp.com/HRwnnr4jf8WJ6X0FTmvzzv" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Join WhatsApp</a>
                         <p class="join-note">Free to join · Quick updates · Community chat</p>
@@ -465,8 +489,9 @@
                 </p>
                 <div class="footer-links">
                     <a href="#about">About</a>
-                    <a href="#events">Events</a>
+                    <a href="#featured-meetup">Events</a>
                     <a href="#blog">Meetups</a>
+                    <a href="communities.html">Communities</a>
                     <a href="#join">Join Us</a>
                     <a href="#founders">Founders</a>
                 </div>
