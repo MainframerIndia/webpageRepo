@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mainframers India - Community of Mainframe Professionals</title>
+    <title>Mainframers India | India's Mainframe Community</title>
+    <meta name="description" content="A volunteer-run community for mainframe professionals and learners across India. Join the conversation, find meetups, and watch community talks.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=JetBrains+Mono:wght@300;400;600&display=swap" rel="stylesheet">
@@ -13,13 +14,15 @@
     <!-- Animated grid background -->
     <div class="grid-background"></div>
     
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
     <!-- Navigation -->
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Main navigation">
         <div class="container">
-            <div class="nav-brand">
-                <img src="media/MainframerIndiaLogo.png" alt="Mainframer India Logo" class="nav-logo">
+            <a class="nav-brand" href="#main-content" aria-label="Mainframers India home">
+                <img src="media/MainframerIndiaLogo.webp" alt="Mainframer India Logo" class="nav-logo">
                 <span class="brand-text">MAINFRAMERS.INDIA</span>
-            </div>
+            </a>
             <ul class="nav-menu">
                 <li><a href="#about">About</a></li>
                 <li><a href="#events">Events</a></li>
@@ -30,41 +33,26 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="container">
+    <main id="main-content" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-heading">
+        <div class="container hero-layout">
             <div class="hero-content">
-                <div class="hero-logo">
-                    <img src="media/MainframerIndiaLogo.png" alt="Mainframer India Logo">
-                </div>
-                <div class="terminal-window">
-                    <div class="terminal-header">
-                        <span class="terminal-dot red"></span>
-                        <span class="terminal-dot yellow"></span>
-                        <span class="terminal-dot green"></span>
-                    </div>
-                    <div class="terminal-body">
-                        <p class="typing-text">
-                            <span class="prompt">mainframe@india:~$</span> 
-                            <span class="command">connect --community=true</span>
-                        </p>
-                        <p class="output">Connecting to Mainframers India...</p>
-                        <p class="output success">✓ Connected successfully</p>
-                    </div>
-                </div>
-                <h1 class="hero-title">
-                    <span class="title-line">The Mainframe</span>
-                    <span class="title-line">Community of India</span>
-                </h1>
+                <p class="hero-kicker"><span aria-hidden="true">&gt;_</span> Volunteer-run community</p>
+                <h1 class="hero-title" id="hero-heading">India’s mainframe community</h1>
                 <p class="hero-subtitle">
-                    Where mainframe professionals, enthusiasts, and learners come together 
-                    to share knowledge, collaborate, and advance the art of enterprise computing.
+                    Trade tips, ask questions, and meet people who work on mainframes.
+                    Application developers, system programmers, operations teams,
+                    administrators, and learners are all welcome.
                 </p>
                 <div class="hero-cta">
-                    <a href="#join" class="btn btn-primary">Join the Community</a>
-                    <a href="#events" class="btn btn-secondary">Upcoming Events</a>
+                    <a href="#join" class="btn btn-primary">Join the community</a>
+                    <a href="#blog" class="btn btn-secondary">Explore meetups</a>
                 </div>
             </div>
+            <figure class="hero-photo">
+                <img src="media/ChennaiMeetup2.webp" alt="Mainframers India members gathered for the Chennai meetup" fetchpriority="high">
+                <figcaption><span aria-hidden="true">&gt;</span> Chennai meetup · December 2025</figcaption>
+            </figure>
         </div>
     </section>
 
@@ -78,20 +66,11 @@
             <div class="about-content">
                 <div class="about-main">
                     <p class="lead">
-                        Mainframers India is a vibrant community of mainframe professionals, 
-                        developers, system programmers, and enthusiasts across India.
+                        Mainframers India is run by volunteers who bring mainframe professionals and learners together across India.
                     </p>
                     <p>
-                        We believe that mainframes are not legacy systems of the past, but 
-                        powerful platforms driving critical business operations today and tomorrow. 
-                        Our community brings together experienced professionals and curious newcomers 
-                        to share knowledge, discuss best practices, and advance mainframe technology 
-                        in the Indian IT landscape.
-                    </p>
-                    <p>
-                        Whether you work with z/OS, manage CICS transactions, develop COBOL or PL1 applications, 
-                        or are just curious about these powerful systems, you'll find a welcoming 
-                        community here.
+                        Ask for help with z/OS, CICS, COBOL, or PL/I. Share what worked on your
+                        project, learn from someone in a different role, or meet other mainframers in your city.
                     </p>
                 </div>
                 <div class="stats-grid">
@@ -120,12 +99,11 @@
         <div class="container">
             <div class="section-header">
                 <span class="section-tag">&lt;events&gt;</span>
-                <h2>Upcoming Events</h2>
+                <h2>Meetups in the works</h2>
             </div>
             <div class="events-intro">
                 <p>
-                    We regularly organize meetups, webinars, and knowledge-sharing sessions 
-                    bringing together mainframe professionals from across India.
+                    These meetups are still being planned. Join the community for confirmed dates and details.
                 </p>
             </div>
             
@@ -134,10 +112,10 @@
                 
                 <div class="event-card">
                     <div class="event-status">Planning</div>
-                    <h3 class="event-title">Bangalore In-person Meetup</h3>
+                    <h3 class="event-title">Bengaluru in-person meetup</h3>
                     <div class="event-meta">
-                        <span class="event-date">📅 TBD - 2026</span>
-                        <span class="event-location">🏢 Bangalore</span>
+                        <span class="event-date">Date to be confirmed</span>
+                        <span class="event-location">Bengaluru</span>
                     </div>
                     <p class="event-description">
                         Deep dive into modernizing mainframe applications with DevOps, 
@@ -152,13 +130,13 @@
 
                 <div class="event-card">
                     <div class="event-status">Idea</div>
-                    <h3 class="event-title">Hyderabad In-person Meetup</h3>
+                    <h3 class="event-title">Hyderabad in-person meetup</h3>
                     <div class="event-meta">
-                        <span class="event-date">📅 Planning Phase</span>
-                        <span class="event-location">Hyderabad if you can help me a location to host</span>
+                        <span class="event-date">Venue needed</span>
+                        <span class="event-location">Hyderabad</span>
                     </div>
                     <p class="event-description">
-                        Anybody in Hyderabad, if you can arrange for a locatiopn to meet, we can do a meetup in Hyderabad as well.
+                        Know a place that could host a Hyderabad meetup? Tell the volunteer team in the community.
                     </p>
                     <div class="event-topics">
                         <span class="topic-tag">COBOL</span>
@@ -183,11 +161,11 @@
         <div class="container">
             <div class="section-header">
                 <span class="section-tag">&lt;meetups&gt;</span>
-                <h2>Online Meetups</h2>
+                <h2>Meetups and recordings</h2>
             </div>
             <div class="blog-intro">
                 <p>
-                    Watch our virtual meetups and webinars on the Mainframer India YouTube channel.
+                    Start with our two-part z/OS system programming series, or catch up on past in-person meetups below.
                 </p>
             </div>
             <div class="blog-grid">
@@ -197,8 +175,8 @@
                         <span class="blog-date">Jan 10, 2026</span>
                     </div>
                     <div class="blog-images">
-                        <a href="https://www.youtube.com/watch?v=k812kdGaJt0" target="_blank">
-                            <img src="https://img.youtube.com/vi/k812kdGaJt0/maxresdefault.jpg" alt="z/OS System Programming Part 1 Webinar" class="blog-image">
+                        <a href="https://www.youtube.com/watch?v=k812kdGaJt0" target="_blank" rel="noopener noreferrer">
+                            <img loading="lazy" decoding="async" src="https://img.youtube.com/vi/k812kdGaJt0/maxresdefault.jpg" alt="z/OS System Programming Part 1 Webinar" class="blog-image">
                         </a>
                     </div>
                     <h3 class="blog-title">z/OS System Programming Part 1</h3>
@@ -206,7 +184,7 @@
                         Learn the basics of z/OS system programming in this introductory webinar.
                         Perfect for those starting their journey in mainframe system administration.
                     </p>
-                    <a href="https://www.youtube.com/watch?v=k812kdGaJt0" target="_blank" class="btn btn-primary">Watch on YouTube</a>
+                    <a href="https://www.youtube.com/watch?v=k812kdGaJt0" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Watch on YouTube</a>
                 </article>
 
                 <article class="blog-card">
@@ -215,8 +193,8 @@
                         <span class="blog-date">Jan 17, 2026</span>
                     </div>
                     <div class="blog-images">
-                        <a href="https://www.youtube.com/watch?v=cHIM0RpmniI" target="_blank">
-                            <img src="https://img.youtube.com/vi/cHIM0RpmniI/maxresdefault.jpg" alt="z/OS System Programming Part 2 Webinar" class="blog-image">
+                        <a href="https://www.youtube.com/watch?v=cHIM0RpmniI" target="_blank" rel="noopener noreferrer">
+                            <img loading="lazy" decoding="async" src="https://img.youtube.com/vi/cHIM0RpmniI/maxresdefault.jpg" alt="z/OS System Programming Part 2 Webinar" class="blog-image">
                         </a>
                     </div>
                     <h3 class="blog-title">z/OS System Programming Part 2</h3>
@@ -224,13 +202,13 @@
                         Continue your z/OS system programming journey in this follow-up webinar.
                         Building on Part 1, we dive deeper into system administration concepts.
                     </p>
-                    <a href="https://www.youtube.com/watch?v=cHIM0RpmniI" target="_blank" class="btn btn-primary">Watch on YouTube</a>
+                    <a href="https://www.youtube.com/watch?v=cHIM0RpmniI" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Watch on YouTube</a>
                 </article>
             </div>
 
             <!-- Onsite Meetups Section -->
             <div class="section-header" style="margin-top: var(--spacing-xl);">
-                <h2>Offline Meetups</h2>
+                <h2>Past in-person meetups</h2>
             </div>
             <div class="blog-intro">
                 <p>
@@ -246,7 +224,7 @@
                         <span class="blog-date">Dec 2025</span>
                     </div>
                     <div class="blog-images">
-                        <img src="media/ChennaiMeetup2.jpeg" alt="Chennai Meetup - Group photo" class="blog-image">
+                        <a class="photo-link" href="media/ChennaiMeetup2.jpeg" aria-label="Enlarge photo: Chennai Meetup - Group photo"><img src="media/ChennaiMeetup2.jpeg" alt="Chennai Meetup - Group photo" class="blog-image" loading="lazy" decoding="async"></a>
                     </div>
                     <h3 class="blog-title">Chennai In-Person Meetup Success</h3>
                     <p class="blog-excerpt">
@@ -254,7 +232,7 @@
                         and network. From entrepreneurs running mainframe startups to young professionals,
                         the diversity was inspiring. One thread in common - Mainframes.
                     </p>
-                    <a href="https://www.linkedin.com/posts/reachsenthilnathan_mainframerindia-chennaimeetup-activity-7407767673016684544-3mNF" target="_blank" class="blog-link">View event highlights →</a>
+                    <a href="https://www.linkedin.com/posts/reachsenthilnathan_mainframerindia-chennaimeetup-activity-7407767673016684544-3mNF" target="_blank" rel="noopener noreferrer" class="blog-link">View event highlights</a>
                 </article>
 
                 <article class="blog-card">
@@ -263,7 +241,7 @@
                         <span class="blog-date">Sep 2025</span>
                     </div>
                     <div class="blog-images blog-images-three">
-                        <img src="media/BangaloreMeetupWithRosalind1.jpeg" alt="Bangalore Meetup - Group photo" class="blog-image">
+                        <a class="photo-link" href="media/BangaloreMeetupWithRosalind1.jpeg" aria-label="Enlarge photo: Bangalore Meetup - Group photo"><img src="media/BangaloreMeetupWithRosalind1.jpeg" alt="Bangalore Meetup - Group photo" class="blog-image" loading="lazy" decoding="async"></a>
                     </div>
                     <h3 class="blog-title">Bangalore Meetup with Rosalind Radcliffe</h3>
                     <p class="blog-excerpt">
@@ -271,7 +249,7 @@
                         3 hours flew by as one topic led to another. We appreciate members who traveled
                         overnight from other cities to be part of this community gathering.
                     </p>
-                    <a href="https://www.linkedin.com/posts/reachsenthilnathan_mainframerindia-bengaluru-ibmz-activity-7370438456654692352-uWHK" target="_blank" class="blog-link">View event highlights →</a>
+                    <a href="https://www.linkedin.com/posts/reachsenthilnathan_mainframerindia-bengaluru-ibmz-activity-7370438456654692352-uWHK" target="_blank" rel="noopener noreferrer" class="blog-link">View event highlights</a>
                 </article>
 
                 <article class="blog-card">
@@ -280,7 +258,7 @@
                         <span class="blog-date">Feb 2025</span>
                     </div>
                     <div class="blog-images">
-                        <img src="media/BangaloreMeetupMikeFulton1.jpeg" alt="Bangalore Meetup - Group photo with Mike Fulton" class="blog-image">
+                        <a class="photo-link" href="media/BangaloreMeetupMikeFulton1.jpeg" aria-label="Enlarge photo: Bangalore Meetup - Group photo with Mike Fulton"><img src="media/BangaloreMeetupMikeFulton1.jpeg" alt="Bangalore Meetup - Group photo with Mike Fulton" class="blog-image" loading="lazy" decoding="async"></a>
                     </div>
                     <h3 class="blog-title">Bangalore Meetup with Mike Fulton & Ben Cox</h3>
                     <p class="blog-excerpt">
@@ -288,7 +266,7 @@
                         GenAI on Mainframe, and Open Source on Mainframe. Special thanks to Mike Fulton
                         and Ben Cox, and to IBM for hosting us. Many traveled 8+ hours to join!
                     </p>
-                    <a href="https://www.linkedin.com/posts/reachsenthilnathan_mainframerindia-bangalore-meetup-activity-7299260384077627392-ATkp" target="_blank" class="blog-link">View event highlights →</a>
+                    <a href="https://www.linkedin.com/posts/reachsenthilnathan_mainframerindia-bangalore-meetup-activity-7299260384077627392-ATkp" target="_blank" rel="noopener noreferrer" class="blog-link">View event highlights</a>
                 </article>
 
                 <article class="blog-card">
@@ -297,7 +275,7 @@
                         <span class="blog-date">Feb 2025</span>
                     </div>
                     <div class="blog-images">
-                        <img src="media/ChennaiMeetupFeb2025.jpeg" alt="Chennai Meetup February 2025 - Quiz session" class="blog-image">
+                        <a class="photo-link" href="media/ChennaiMeetupFeb2025.jpeg" aria-label="Enlarge photo: Chennai Meetup February 2025 - Quiz session"><img src="media/ChennaiMeetupFeb2025.jpeg" alt="Chennai Meetup February 2025 - Quiz session" class="blog-image" loading="lazy" decoding="async"></a>
                     </div>
                     <h3 class="blog-title">Chennai Meetup with Mainframe Quiz</h3>
                     <p class="blog-excerpt">
@@ -305,7 +283,7 @@
                         careers and technology. A fun quiz created an engaging atmosphere. Thanks to all who
                         traveled from Bangalore and helped organize this great gathering!
                     </p>
-                    <a href="https://www.linkedin.com/feed/update/urn:li:activity:7291721415173586944/" target="_blank" class="blog-link">View event highlights →</a>
+                    <a href="https://www.linkedin.com/feed/update/urn:li:activity:7291721415173586944/" target="_blank" rel="noopener noreferrer" class="blog-link">View event highlights</a>
                 </article>
             </div>
 
@@ -336,19 +314,19 @@
                             Join our active Slack workspace for real-time discussions, 
                             Q&A, knowledge sharing, and networking with mainframe professionals.
                         </p>
-                        <a href="#" class="btn btn-primary">Join Slack</a>
-                        <p class="join-note">Free to join • Active community • 24/7 discussions</p>
+                        <a href="#whatsapp" class="btn btn-secondary">Ask for a Slack invite</a>
+                        <p class="join-note">Ask the volunteer team in WhatsApp for the current Slack invite.</p>
                     </div>
 
                     <div class="join-card">
                         <div class="join-icon">📱</div>
-                        <h3>WhatsApp Community</h3>
+                        <h3 id="whatsapp">WhatsApp Community</h3>
                         <p>
                             Join our WhatsApp community for quick updates, discussions, and
                             instant connection with fellow mainframe professionals.
                         </p>
                         <a href="https://chat.whatsapp.com/HRwnnr4jf8WJ6X0FTmvzzv" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Join WhatsApp</a>
-                        <p class="join-note">Free to join • Quick updates • Community chat</p>
+                        <p class="join-note">Free to join · Quick updates · Community chat</p>
                     </div>
                 </div>
 
@@ -402,7 +380,7 @@
                         Community builder and mainframe enthusiast driving the vision of
                         connecting mainframe professionals across India.
                     </p>
-                    <a href="https://www.linkedin.com/in/reachsenthilnathan/" target="_blank" class="founder-link">
+                    <a href="https://www.linkedin.com/in/reachsenthilnathan/" target="_blank" rel="noopener noreferrer" class="founder-link">
                         <span class="linkedin-icon">in</span> LinkedIn Profile
                     </a>
                 </div>
@@ -415,7 +393,7 @@
                         Mainframe expert dedicated to fostering knowledge sharing and
                         professional growth in the community.
                     </p>
-                    <a href="https://www.linkedin.com/in/pritamlad/" target="_blank" class="founder-link">
+                    <a href="https://www.linkedin.com/in/pritamlad/" target="_blank" rel="noopener noreferrer" class="founder-link">
                         <span class="linkedin-icon">in</span> LinkedIn Profile
                     </a>
                 </div>
@@ -428,7 +406,7 @@
                         Veteran mainframer passionate about mentoring the next generation
                         of mainframe professionals.
                     </p>
-                    <a href="https://www.linkedin.com/in/jvsrinivasan/" target="_blank" class="founder-link">
+                    <a href="https://www.linkedin.com/in/jvsrinivasan/" target="_blank" rel="noopener noreferrer" class="founder-link">
                         <span class="linkedin-icon">in</span> LinkedIn Profile
                     </a>
                 </div>
@@ -441,7 +419,7 @@
                         Community organizer bringing mainframers together through engaging
                         events and discussions.
                     </p>
-                    <a href="https://www.linkedin.com/in/mohammed-aathil/" target="_blank" class="founder-link">
+                    <a href="https://www.linkedin.com/in/mohammed-aathil/" target="_blank" rel="noopener noreferrer" class="founder-link">
                         <span class="linkedin-icon">in</span> LinkedIn Profile
                     </a>
                 </div>
@@ -451,8 +429,7 @@
                     <h3 class="founder-name">Akilan</h3>
                     <p class="founder-role">Intern</p>
                     <p class="founder-bio">
-                        Creative mind behind the design of this website. Senthil's kid who
-                        made the entire website you see here.
+                        Designed and built the original Mainframers India website.
                     </p>
                     <span class="founder-link founder-link-disabled">
                         Young Designer
@@ -466,20 +443,21 @@
         </div>
     </section>
 
-    <!-- Lightbox for image popup -->
-    <div class="lightbox" id="lightbox">
-        <div class="lightbox-content">
-            <button class="lightbox-close" id="lightbox-close">&times;</button>
-            <img src="" alt="" id="lightbox-img">
-        </div>
-    </div>
+    </main>
+
+    <dialog class="lightbox" id="lightbox" aria-label="Meetup photo">
+        <form method="dialog">
+            <button class="lightbox-close" aria-label="Close photo" autofocus>&times;</button>
+        </form>
+        <img alt="" id="lightbox-img">
+    </dialog>
 
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
                 <div class="footer-brand">
-                    <img src="media/MainframerIndiaLogo.png" alt="Mainframer India Logo" class="footer-logo">
+                    <img src="media/MainframerIndiaLogo.webp" alt="Mainframer India Logo" class="footer-logo">
                     <span class="brand-text">MAINFRAMERS.INDIA</span>
                 </div>
                 <p class="footer-tagline">
