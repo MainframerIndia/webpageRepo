@@ -217,7 +217,7 @@ body {
 .hero-photo img {
     display: block;
     width: 100%;
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 1280 / 540;
     object-fit: cover;
 }
 
@@ -948,7 +948,6 @@ body {
     .nav-menu { flex-wrap: wrap; }
     :where(main, section[id], #whatsapp) { scroll-margin-top: 1rem; }
     .hero-layout { grid-template-columns: 1fr; }
-    .hero-photo img { aspect-ratio: 16 / 10; }
 }
 
 @media (max-width: 40rem) {
